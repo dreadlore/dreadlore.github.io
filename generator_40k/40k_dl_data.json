@@ -1,7 +1,7 @@
 {
   "meta": {
     "system": "DreadLore: Warhammer 40k Character Skin Generator",
-    "schema_version": "1.0-locked",
+    "schema_version": "1.2-locked",
     "arbiter_cheat_sheet_ref": "40k-dl-arbiter-cheat-sheet-v1.2.pdf",
     "gates": {
       "Big_Kids": {
