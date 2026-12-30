@@ -1,0 +1,1713 @@
+{
+  "meta": {
+    "system": "DreadLore: Warhammer 40k Character Skin Generator",
+    "schema_version": "1.0-locked",
+    "arbiter_cheat_sheet_ref": "40k-dl-arbiter-cheat-sheet-v1.2.pdf",
+    "gates": {
+      "Big_Kids": {
+        "code": "B",
+        "values": [
+          0,
+          1
+        ],
+        "description": "Toggles transhumans and campaign-warping specialists (AFF001 Adeptus Astartes, AFF006 Officio Assassinorum, AFF010 Sisters of Silence)."
+      },
+      "Outliers": {
+        "code": "O",
+        "values": [
+          0,
+          1
+        ],
+        "description": "Toggles demi-gods and heavy war machines (AFF016-04 Knight Pilot, NAT-07, NAT-08, RNK-06, and triggers the AFF023 Custodes manual override)."
+      }
+    },
+    "lore_locks": [
+      {
+        "trigger": "AFF001",
+        "force_nature": "NAT-08",
+        "reason": "Adeptus Astartes are always Transhuman / Gene-Forged."
+      },
+      {
+        "trigger": "AFF023",
+        "force_nature": "NAT-08",
+        "reason": "Adeptus Custodes are always Transhuman / Gene-Forged."
+      },
+      {
+        "trigger": "AFF010",
+        "force_nature": "NAT-07",
+        "reason": "Sisters of Silence are always Blank / Pariah."
+      },
+      {
+        "trigger": "AFF006-04",
+        "force_nature": "NAT-07",
+        "reason": "Culexus Assassins are always Blank / Pariah."
+      }
+    ],
+    "aff023_override": "AFF023 (Adeptus Custodes) has Base_Weight = 0 and does not appear in any d100_tables roll range. Only reachable via Arbiter manual pick or agreed table trigger when Outliers (O) = 1."
+  },
+  "affiliations": [
+    {
+      "Affiliation_ID": "AFF001",
+      "Name": "Adeptus Astartes",
+      "Family": "Astartes",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Big_Kids",
+      "Base_Weight": 4,
+      "Campaign_Settings": "Military, Void, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF002",
+      "Name": "Astra Militarum",
+      "Family": "Military",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 16,
+      "Campaign_Settings": "Military, Frontier, Void, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF003",
+      "Name": "Planetary Defence Force (PDF)",
+      "Family": "Military",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 12,
+      "Campaign_Settings": "Military, Hive, Frontier, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF004",
+      "Name": "Adeptus Arbites",
+      "Family": "Law",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 7,
+      "Campaign_Settings": "Hive, Institution, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF005",
+      "Name": "Inquisition",
+      "Family": "Secret",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 5,
+      "Campaign_Settings": "Institution, Hive, Void, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF006",
+      "Name": "Officio Assassinorum",
+      "Family": "Secret",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Big_Kids",
+      "Base_Weight": 2,
+      "Campaign_Settings": "Military, Institution, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF007",
+      "Name": "Adeptus Mechanicus",
+      "Family": "Tech",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 10,
+      "Campaign_Settings": "Military, Hive, Frontier, Institution, Void, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF008",
+      "Name": "Adeptus Ministorum (Ecclesiarchy)",
+      "Family": "Faith",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 8,
+      "Campaign_Settings": "Hive, Frontier, Institution, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF009",
+      "Name": "Adepta Sororitas",
+      "Family": "Faith",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 6,
+      "Campaign_Settings": "Military, Institution, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF010",
+      "Name": "Sisters of Silence",
+      "Family": "Anathema",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Big_Kids",
+      "Base_Weight": 1,
+      "Campaign_Settings": "Institution, Void, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF011",
+      "Name": "Adeptus Administratum",
+      "Family": "Bureaucracy",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 8,
+      "Campaign_Settings": "Hive, Institution, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF012",
+      "Name": "Navis Imperialis (Imperial Navy)",
+      "Family": "Void",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 10,
+      "Campaign_Settings": "Military, Void, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF013",
+      "Name": "Navis Nobilite (Navigators)",
+      "Family": "Void",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 3,
+      "Campaign_Settings": "Void, Institution, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF014",
+      "Name": "Adeptus Astra Telepathica",
+      "Family": "Psykana",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 4,
+      "Campaign_Settings": "Institution, Void, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF015",
+      "Name": "Rogue Trader Dynasty",
+      "Family": "Void",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 6,
+      "Campaign_Settings": "Frontier, Void, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF016",
+      "Name": "Imperial Nobility & Knight Houses",
+      "Family": "Nobility",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 5,
+      "Campaign_Settings": "Hive, Frontier, Institution, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF017",
+      "Name": "Hive Civilians & Guilders",
+      "Family": "Civilian",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 12,
+      "Campaign_Settings": "Hive, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF018",
+      "Name": "Underhive Gangs & Criminals",
+      "Family": "Underworld",
+      "Default_Allegiance": "Underworld",
+      "Power_Tier": "Standard",
+      "Base_Weight": 8,
+      "Campaign_Settings": "Hive, Frontier, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF019",
+      "Name": "Frontier Colonists & Outriders",
+      "Family": "Civilian",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Standard",
+      "Base_Weight": 9,
+      "Campaign_Settings": "Frontier, Open Imperial, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF020",
+      "Name": "Void-Born Free Traders & Smugglers",
+      "Family": "Underworld",
+      "Default_Allegiance": "Independent",
+      "Power_Tier": "Standard",
+      "Base_Weight": 6,
+      "Campaign_Settings": "Void, Frontier, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF021",
+      "Name": "Mercenaries & Bounty Hunters",
+      "Family": "Independent",
+      "Default_Allegiance": "Independent",
+      "Power_Tier": "Standard",
+      "Base_Weight": 6,
+      "Campaign_Settings": "Frontier, Hive, Void, Open All"
+    },
+    {
+      "Affiliation_ID": "AFF022",
+      "Name": "Heretics & Cultists",
+      "Family": "Chaos",
+      "Default_Allegiance": "Chaos",
+      "Power_Tier": "Standard",
+      "Base_Weight": 5,
+      "Campaign_Settings": "Open All"
+    },
+    {
+      "Affiliation_ID": "AFF023",
+      "Name": "Adeptus Custodes",
+      "Family": "Talons",
+      "Default_Allegiance": "Imperial",
+      "Power_Tier": "Outlier",
+      "Base_Weight": 0,
+      "Campaign_Settings": "Outlier Gate"
+    }
+  ],
+  "d100_tables": {
+    "MILITARY_IMPERIAL_NO_OUTLIERS": [
+      {
+        "min": 1,
+        "max": 6,
+        "Affiliation_ID": "AFF001",
+        "Name": "Adeptus Astartes",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 7,
+        "max": 34,
+        "Affiliation_ID": "AFF002",
+        "Name": "Astra Militarum",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 35,
+        "max": 52,
+        "Affiliation_ID": "AFF003",
+        "Name": "Planetary Defence Force (PDF)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 53,
+        "max": 55,
+        "Affiliation_ID": "AFF006",
+        "Name": "Officio Assassinorum",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 56,
+        "max": 70,
+        "Affiliation_ID": "AFF007",
+        "Name": "Adeptus Mechanicus",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 71,
+        "max": 82,
+        "Affiliation_ID": "AFF009",
+        "Name": "Adepta Sororitas",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 83,
+        "max": 100,
+        "Affiliation_ID": "AFF012",
+        "Name": "Navis Imperialis (Imperial Navy)",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "HIVE_IMPERIAL_NO_OUTLIERS": [
+      {
+        "min": 1,
+        "max": 14,
+        "Affiliation_ID": "AFF003",
+        "Name": "Planetary Defence Force (PDF)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 15,
+        "max": 28,
+        "Affiliation_ID": "AFF004",
+        "Name": "Adeptus Arbites",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 29,
+        "max": 35,
+        "Affiliation_ID": "AFF005",
+        "Name": "Inquisition",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 36,
+        "max": 48,
+        "Affiliation_ID": "AFF007",
+        "Name": "Adeptus Mechanicus",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 49,
+        "max": 58,
+        "Affiliation_ID": "AFF008",
+        "Name": "Adeptus Ministorum (Ecclesiarchy)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 59,
+        "max": 72,
+        "Affiliation_ID": "AFF011",
+        "Name": "Adeptus Administratum",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 73,
+        "max": 80,
+        "Affiliation_ID": "AFF016",
+        "Name": "Imperial Nobility & Knight Houses",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 81,
+        "max": 100,
+        "Affiliation_ID": "AFF017",
+        "Name": "Hive Civilians & Guilders",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "FRONTIER_IMPERIAL_NO_OUTLIERS": [
+      {
+        "min": 1,
+        "max": 18,
+        "Affiliation_ID": "AFF002",
+        "Name": "Astra Militarum",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 19,
+        "max": 34,
+        "Affiliation_ID": "AFF003",
+        "Name": "Planetary Defence Force (PDF)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 35,
+        "max": 48,
+        "Affiliation_ID": "AFF007",
+        "Name": "Adeptus Mechanicus",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 49,
+        "max": 58,
+        "Affiliation_ID": "AFF008",
+        "Name": "Adeptus Ministorum (Ecclesiarchy)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 59,
+        "max": 72,
+        "Affiliation_ID": "AFF015",
+        "Name": "Rogue Trader Dynasty",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 73,
+        "max": 80,
+        "Affiliation_ID": "AFF016",
+        "Name": "Imperial Nobility & Knight Houses",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 81,
+        "max": 100,
+        "Affiliation_ID": "AFF019",
+        "Name": "Frontier Colonists & Outriders",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "INSTITUTION_IMPERIAL_NO_OUTLIERS": [
+      {
+        "min": 1,
+        "max": 12,
+        "Affiliation_ID": "AFF004",
+        "Name": "Adeptus Arbites",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 13,
+        "max": 24,
+        "Affiliation_ID": "AFF005",
+        "Name": "Inquisition",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 25,
+        "max": 28,
+        "Affiliation_ID": "AFF006",
+        "Name": "Officio Assassinorum",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 29,
+        "max": 42,
+        "Affiliation_ID": "AFF007",
+        "Name": "Adeptus Mechanicus",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 43,
+        "max": 54,
+        "Affiliation_ID": "AFF008",
+        "Name": "Adeptus Ministorum (Ecclesiarchy)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 55,
+        "max": 64,
+        "Affiliation_ID": "AFF009",
+        "Name": "Adepta Sororitas",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 65,
+        "max": 68,
+        "Affiliation_ID": "AFF010",
+        "Name": "Sisters of Silence",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 69,
+        "max": 80,
+        "Affiliation_ID": "AFF011",
+        "Name": "Adeptus Administratum",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 81,
+        "max": 86,
+        "Affiliation_ID": "AFF013",
+        "Name": "Navis Nobilite (Navigators)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 87,
+        "max": 94,
+        "Affiliation_ID": "AFF014",
+        "Name": "Adeptus Astra Telepathica",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 95,
+        "max": 100,
+        "Affiliation_ID": "AFF016",
+        "Name": "Imperial Nobility & Knight Houses",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "VOID_IMPERIAL_NO_OUTLIERS": [
+      {
+        "min": 1,
+        "max": 5,
+        "Affiliation_ID": "AFF001",
+        "Name": "Adeptus Astartes",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 6,
+        "max": 18,
+        "Affiliation_ID": "AFF002",
+        "Name": "Astra Militarum",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 19,
+        "max": 24,
+        "Affiliation_ID": "AFF005",
+        "Name": "Inquisition",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 25,
+        "max": 40,
+        "Affiliation_ID": "AFF007",
+        "Name": "Adeptus Mechanicus",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 41,
+        "max": 43,
+        "Affiliation_ID": "AFF010",
+        "Name": "Sisters of Silence",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 44,
+        "max": 66,
+        "Affiliation_ID": "AFF012",
+        "Name": "Navis Imperialis (Imperial Navy)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 67,
+        "max": 74,
+        "Affiliation_ID": "AFF013",
+        "Name": "Navis Nobilite (Navigators)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 75,
+        "max": 82,
+        "Affiliation_ID": "AFF014",
+        "Name": "Adeptus Astra Telepathica",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 83,
+        "max": 100,
+        "Affiliation_ID": "AFF015",
+        "Name": "Rogue Trader Dynasty",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "OPEN_IMPERIAL_NO_OUTLIERS": [
+      {
+        "min": 1,
+        "max": 3,
+        "Affiliation_ID": "AFF001",
+        "Name": "Adeptus Astartes",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 4,
+        "max": 14,
+        "Affiliation_ID": "AFF002",
+        "Name": "Astra Militarum",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 15,
+        "max": 22,
+        "Affiliation_ID": "AFF003",
+        "Name": "Planetary Defence Force (PDF)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 23,
+        "max": 28,
+        "Affiliation_ID": "AFF004",
+        "Name": "Adeptus Arbites",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 29,
+        "max": 33,
+        "Affiliation_ID": "AFF005",
+        "Name": "Inquisition",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 34,
+        "max": 35,
+        "Affiliation_ID": "AFF006",
+        "Name": "Officio Assassinorum",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 36,
+        "max": 44,
+        "Affiliation_ID": "AFF007",
+        "Name": "Adeptus Mechanicus",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 45,
+        "max": 50,
+        "Affiliation_ID": "AFF008",
+        "Name": "Adeptus Ministorum (Ecclesiarchy)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 51,
+        "max": 55,
+        "Affiliation_ID": "AFF009",
+        "Name": "Adepta Sororitas",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 56,
+        "max": 56,
+        "Affiliation_ID": "AFF010",
+        "Name": "Sisters of Silence",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 57,
+        "max": 63,
+        "Affiliation_ID": "AFF011",
+        "Name": "Adeptus Administratum",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 64,
+        "max": 71,
+        "Affiliation_ID": "AFF012",
+        "Name": "Navis Imperialis (Imperial Navy)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 72,
+        "max": 74,
+        "Affiliation_ID": "AFF013",
+        "Name": "Navis Nobilite (Navigators)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 75,
+        "max": 77,
+        "Affiliation_ID": "AFF014",
+        "Name": "Adeptus Astra Telepathica",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 78,
+        "max": 82,
+        "Affiliation_ID": "AFF015",
+        "Name": "Rogue Trader Dynasty",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 83,
+        "max": 87,
+        "Affiliation_ID": "AFF016",
+        "Name": "Imperial Nobility & Knight Houses",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 88,
+        "max": 94,
+        "Affiliation_ID": "AFF017",
+        "Name": "Hive Civilians & Guilders",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 95,
+        "max": 100,
+        "Affiliation_ID": "AFF019",
+        "Name": "Frontier Colonists & Outriders",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "OPEN_ALL_ALLEGIANCES_NO_OUTLIERS": [
+      {
+        "min": 1,
+        "max": 2,
+        "Affiliation_ID": "AFF001",
+        "Name": "Adeptus Astartes",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 3,
+        "max": 11,
+        "Affiliation_ID": "AFF002",
+        "Name": "Astra Militarum",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 12,
+        "max": 18,
+        "Affiliation_ID": "AFF003",
+        "Name": "Planetary Defence Force (PDF)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 19,
+        "max": 23,
+        "Affiliation_ID": "AFF004",
+        "Name": "Adeptus Arbites",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 24,
+        "max": 27,
+        "Affiliation_ID": "AFF005",
+        "Name": "Inquisition",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 28,
+        "max": 28,
+        "Affiliation_ID": "AFF006",
+        "Name": "Officio Assassinorum",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 29,
+        "max": 35,
+        "Affiliation_ID": "AFF007",
+        "Name": "Adeptus Mechanicus",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 36,
+        "max": 40,
+        "Affiliation_ID": "AFF008",
+        "Name": "Adeptus Ministorum (Ecclesiarchy)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 41,
+        "max": 44,
+        "Affiliation_ID": "AFF009",
+        "Name": "Adepta Sororitas",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 45,
+        "max": 45,
+        "Affiliation_ID": "AFF010",
+        "Name": "Sisters of Silence",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 46,
+        "max": 50,
+        "Affiliation_ID": "AFF011",
+        "Name": "Adeptus Administratum",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 51,
+        "max": 56,
+        "Affiliation_ID": "AFF012",
+        "Name": "Navis Imperialis (Imperial Navy)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 57,
+        "max": 59,
+        "Affiliation_ID": "AFF013",
+        "Name": "Navis Nobilite (Navigators)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 60,
+        "max": 62,
+        "Affiliation_ID": "AFF014",
+        "Name": "Adeptus Astra Telepathica",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 63,
+        "max": 67,
+        "Affiliation_ID": "AFF015",
+        "Name": "Rogue Trader Dynasty",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 68,
+        "max": 71,
+        "Affiliation_ID": "AFF016",
+        "Name": "Imperial Nobility & Knight Houses",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 72,
+        "max": 77,
+        "Affiliation_ID": "AFF017",
+        "Name": "Hive Civilians & Guilders",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 78,
+        "max": 83,
+        "Affiliation_ID": "AFF018",
+        "Name": "Underhive Gangs & Criminals",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 84,
+        "max": 88,
+        "Affiliation_ID": "AFF019",
+        "Name": "Frontier Colonists & Outriders",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 89,
+        "max": 92,
+        "Affiliation_ID": "AFF020",
+        "Name": "Void-Born Free Traders & Smugglers",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 93,
+        "max": 96,
+        "Affiliation_ID": "AFF021",
+        "Name": "Mercenaries & Bounty Hunters",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 97,
+        "max": 100,
+        "Affiliation_ID": "AFF022",
+        "Name": "Heretics & Cultists",
+        "Power_Tier": "Standard"
+      }
+    ]
+  },
+  "archetypes": {
+    "AFF001": [
+      {
+        "min": 1,
+        "max": 35,
+        "Archetype_ID": "AFF001-01",
+        "Name": "Tactical / Battleline Marine",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 36,
+        "max": 55,
+        "Archetype_ID": "AFF001-02",
+        "Name": "Assault / Close Support",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 56,
+        "max": 75,
+        "Archetype_ID": "AFF001-03",
+        "Name": "Devastator / Fire Support",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 76,
+        "max": 85,
+        "Archetype_ID": "AFF001-04",
+        "Name": "Scout / Vanguard",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 86,
+        "max": 93,
+        "Archetype_ID": "AFF001-05",
+        "Name": "Techmarine / Apothecary",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 94,
+        "max": 100,
+        "Archetype_ID": "AFF001-06",
+        "Name": "Chaplain / Librarian",
+        "Power_Tier": "Big_Kids"
+      }
+    ],
+    "AFF002": [
+      {
+        "min": 1,
+        "max": 35,
+        "Archetype_ID": "AFF002-01",
+        "Name": "Line Trooper / Infantry",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 36,
+        "max": 50,
+        "Archetype_ID": "AFF002-02",
+        "Name": "Heavy / Special Weapons Specialist",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 51,
+        "max": 65,
+        "Archetype_ID": "AFF002-03",
+        "Name": "Scout / Sniper / Recon",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 66,
+        "max": 80,
+        "Archetype_ID": "AFF002-04",
+        "Name": "Armoured / Vehicle Crew",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 81,
+        "max": 90,
+        "Archetype_ID": "AFF002-05",
+        "Name": "Field Medic / Vox-Operator",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "Archetype_ID": "AFF002-06",
+        "Name": "Officer / Commissar",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF003": [
+      {
+        "min": 1,
+        "max": 45,
+        "Archetype_ID": "AFF003-01",
+        "Name": "Garrison Trooper",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 46,
+        "max": 65,
+        "Archetype_ID": "AFF003-02",
+        "Name": "Enforcer / Riot Control",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 66,
+        "max": 80,
+        "Archetype_ID": "AFF003-03",
+        "Name": "Checkpoint / Patrol Sergeant",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 81,
+        "max": 92,
+        "Archetype_ID": "AFF003-04",
+        "Name": "Support Gunner / Driver",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 93,
+        "max": 100,
+        "Archetype_ID": "AFF003-05",
+        "Name": "Junior Commander",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF004": [
+      {
+        "min": 1,
+        "max": 40,
+        "Archetype_ID": "AFF004-01",
+        "Name": "Patrol Arbitrator",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 41,
+        "max": 60,
+        "Archetype_ID": "AFF004-02",
+        "Name": "Shock / Riot Suppressor",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 61,
+        "max": 80,
+        "Archetype_ID": "AFF004-03",
+        "Name": "Investigator / Verispex",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 81,
+        "max": 92,
+        "Archetype_ID": "AFF004-04",
+        "Name": "Cyber-Mastiff Handler",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 93,
+        "max": 100,
+        "Archetype_ID": "AFF004-05",
+        "Name": "Proctor / Judge",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF005": [
+      {
+        "min": 1,
+        "max": 35,
+        "Archetype_ID": "AFF005-01",
+        "Name": "Acolyte / Field Agent",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 36,
+        "max": 55,
+        "Archetype_ID": "AFF005-02",
+        "Name": "Interrogator / Seeker",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 56,
+        "max": 75,
+        "Archetype_ID": "AFF005-03",
+        "Name": "Savant / Lorekeeper",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 76,
+        "max": 90,
+        "Archetype_ID": "AFF005-04",
+        "Name": "Crusader / Enforcer",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "Archetype_ID": "AFF005-05",
+        "Name": "Inquisitor (or Heir)",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF006": [
+      {
+        "min": 1,
+        "max": 28,
+        "Archetype_ID": "AFF006-01",
+        "Name": "Vindicare (Marksman)",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 29,
+        "max": 54,
+        "Archetype_ID": "AFF006-02",
+        "Name": "Callidus (Infiltrator)",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 55,
+        "max": 78,
+        "Archetype_ID": "AFF006-03",
+        "Name": "Eversor (Shock Killer)",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 79,
+        "max": 100,
+        "Archetype_ID": "AFF006-04",
+        "Name": "Culexus (Anti-Psyker)",
+        "Power_Tier": "Big_Kids"
+      }
+    ],
+    "AFF007": [
+      {
+        "min": 1,
+        "max": 30,
+        "Archetype_ID": "AFF007-01",
+        "Name": "Skitarii Ranger / Vanguard",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 31,
+        "max": 55,
+        "Archetype_ID": "AFF007-02",
+        "Name": "Enginseer / Field Tech",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 56,
+        "max": 72,
+        "Archetype_ID": "AFF007-03",
+        "Name": "Lexmechanic / Data-Scribe",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 73,
+        "max": 86,
+        "Archetype_ID": "AFF007-04",
+        "Name": "Biologis / Genetor",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 87,
+        "max": 100,
+        "Archetype_ID": "AFF007-05",
+        "Name": "Tech-Priest / Magos",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF008": [
+      {
+        "min": 1,
+        "max": 35,
+        "Archetype_ID": "AFF008-01",
+        "Name": "Missionary / Preacher",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 36,
+        "max": 60,
+        "Archetype_ID": "AFF008-02",
+        "Name": "Zealot / Redemptionist",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 61,
+        "max": 80,
+        "Archetype_ID": "AFF008-03",
+        "Name": "Cleric / Shrine Keeper",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 81,
+        "max": 92,
+        "Archetype_ID": "AFF008-04",
+        "Name": "Confessor / Witch-Finder",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 93,
+        "max": 100,
+        "Archetype_ID": "AFF008-05",
+        "Name": "Cardinal's Envoy",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF009": [
+      {
+        "min": 1,
+        "max": 45,
+        "Archetype_ID": "AFF009-01",
+        "Name": "Battle Sister",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 46,
+        "max": 65,
+        "Archetype_ID": "AFF009-02",
+        "Name": "Hospitaller (Medic)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 66,
+        "max": 80,
+        "Archetype_ID": "AFF009-03",
+        "Name": "Dialogus (Scholar/Envoy)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 81,
+        "max": 92,
+        "Archetype_ID": "AFF009-04",
+        "Name": "Seraphim / Dominion",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 93,
+        "max": 100,
+        "Archetype_ID": "AFF009-05",
+        "Name": "Canoness / Palatine",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF010": [
+      {
+        "min": 1,
+        "max": 40,
+        "Archetype_ID": "AFF010-01",
+        "Name": "Prosecutor (Bolter)",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 41,
+        "max": 70,
+        "Archetype_ID": "AFF010-02",
+        "Name": "Vigilator (Executioner Blade)",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 71,
+        "max": 90,
+        "Archetype_ID": "AFF010-03",
+        "Name": "Witchseeker (Flamer)",
+        "Power_Tier": "Big_Kids"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "Archetype_ID": "AFF010-04",
+        "Name": "Knight-Centura (Commander)",
+        "Power_Tier": "Big_Kids"
+      }
+    ],
+    "AFF011": [
+      {
+        "min": 1,
+        "max": 40,
+        "Archetype_ID": "AFF011-01",
+        "Name": "Scribe / Clerk",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 41,
+        "max": 65,
+        "Archetype_ID": "AFF011-02",
+        "Name": "Auditor / Tithe Assessor",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 66,
+        "max": 85,
+        "Archetype_ID": "AFF011-03",
+        "Name": "Logistician / Quartermaster",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 86,
+        "max": 100,
+        "Archetype_ID": "AFF011-04",
+        "Name": "Archivist / Envoy",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF012": [
+      {
+        "min": 1,
+        "max": 35,
+        "Archetype_ID": "AFF012-01",
+        "Name": "Armsmen / Breacher",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 36,
+        "max": 55,
+        "Archetype_ID": "AFF012-02",
+        "Name": "Void Rating / Crew",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 56,
+        "max": 75,
+        "Archetype_ID": "AFF012-03",
+        "Name": "Pilot (Shuttle/Fighter)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 76,
+        "max": 90,
+        "Archetype_ID": "AFF012-04",
+        "Name": "Bridge Officer / Helmsman",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "Archetype_ID": "AFF012-05",
+        "Name": "Ship Captain / Commodore",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF013": [
+      {
+        "min": 1,
+        "max": 50,
+        "Archetype_ID": "AFF013-01",
+        "Name": "Junior Navigator",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 51,
+        "max": 80,
+        "Archetype_ID": "AFF013-02",
+        "Name": "House Envoy / Scion",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 81,
+        "max": 100,
+        "Archetype_ID": "AFF013-03",
+        "Name": "Senior Warp-Seer",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF014": [
+      {
+        "min": 1,
+        "max": 45,
+        "Archetype_ID": "AFF014-01",
+        "Name": "Sanctioned Psyker",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 46,
+        "max": 75,
+        "Archetype_ID": "AFF014-02",
+        "Name": "Astropath (Comms)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 76,
+        "max": 90,
+        "Archetype_ID": "AFF014-03",
+        "Name": "Black Ship Warden",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "Archetype_ID": "AFF014-04",
+        "Name": "Primaris / Choir Master",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF015": [
+      {
+        "min": 1,
+        "max": 30,
+        "Archetype_ID": "AFF015-01",
+        "Name": "Retinue Guard / Explorer",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 31,
+        "max": 55,
+        "Archetype_ID": "AFF015-02",
+        "Name": "Seneschal / Fixer",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 56,
+        "max": 75,
+        "Archetype_ID": "AFF015-03",
+        "Name": "Void-Master / Pilot",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 76,
+        "max": 90,
+        "Archetype_ID": "AFF015-04",
+        "Name": "Xeno-Broker / Scholar",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "Archetype_ID": "AFF015-05",
+        "Name": "Rogue Trader / Heir",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF016": [
+      {
+        "min": 1,
+        "max": 40,
+        "Archetype_ID": "AFF016-01",
+        "Name": "House Scion / Diplomat",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 41,
+        "max": 70,
+        "Archetype_ID": "AFF016-02",
+        "Name": "House Guard / Duellist",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 71,
+        "max": 90,
+        "Archetype_ID": "AFF016-03",
+        "Name": "Steward / Spymaster",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "Archetype_ID": "AFF016-04",
+        "Name": "Knight Pilot (Noble)",
+        "Power_Tier": "Outlier"
+      }
+    ],
+    "AFF017": [
+      {
+        "min": 1,
+        "max": 35,
+        "Archetype_ID": "AFF017-01",
+        "Name": "Factorum Worker / Artisan",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 36,
+        "max": 60,
+        "Archetype_ID": "AFF017-02",
+        "Name": "Guild Merchant / Broker",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 61,
+        "max": 82,
+        "Archetype_ID": "AFF017-03",
+        "Name": "Medicae / Chirurgeon",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 83,
+        "max": 100,
+        "Archetype_ID": "AFF017-04",
+        "Name": "Journalist / Scribe / Fixer",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF018": [
+      {
+        "min": 1,
+        "max": 35,
+        "Archetype_ID": "AFF018-01",
+        "Name": "Ganger / Enforcer",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 36,
+        "max": 60,
+        "Archetype_ID": "AFF018-02",
+        "Name": "Thief / Infiltrator",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 61,
+        "max": 82,
+        "Archetype_ID": "AFF018-03",
+        "Name": "Smuggler / Fence",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 83,
+        "max": 100,
+        "Archetype_ID": "AFF018-04",
+        "Name": "Syndicate Boss / Fixer",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF019": [
+      {
+        "min": 1,
+        "max": 40,
+        "Archetype_ID": "AFF019-01",
+        "Name": "Homesteader / Militia",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 41,
+        "max": 70,
+        "Archetype_ID": "AFF019-02",
+        "Name": "Scout / Outrider / Guide",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 71,
+        "max": 88,
+        "Archetype_ID": "AFF019-03",
+        "Name": "Prospector / Salvager",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 89,
+        "max": 100,
+        "Archetype_ID": "AFF019-04",
+        "Name": "Frontier Marshal / Trader",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF020": [
+      {
+        "min": 1,
+        "max": 40,
+        "Archetype_ID": "AFF020-01",
+        "Name": "Deckhand / Runner",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 41,
+        "max": 70,
+        "Archetype_ID": "AFF020-02",
+        "Name": "Smuggler Pilot",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 71,
+        "max": 90,
+        "Archetype_ID": "AFF020-03",
+        "Name": "Black-Market Broker",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "Archetype_ID": "AFF020-04",
+        "Name": "Free Captain",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF021": [
+      {
+        "min": 1,
+        "max": 40,
+        "Archetype_ID": "AFF021-01",
+        "Name": "Sellsword / Gun-for-Hire",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 41,
+        "max": 70,
+        "Archetype_ID": "AFF021-02",
+        "Name": "Bounty Hunter / Tracker",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 71,
+        "max": 90,
+        "Archetype_ID": "AFF021-03",
+        "Name": "Bodyguard / Enforcer",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 91,
+        "max": 100,
+        "Archetype_ID": "AFF021-04",
+        "Name": "Assassin / Freelance Fixer",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF022": [
+      {
+        "min": 1,
+        "max": 40,
+        "Archetype_ID": "AFF022-01",
+        "Name": "Cultist Initiate / Zealot",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 41,
+        "max": 68,
+        "Archetype_ID": "AFF022-02",
+        "Name": "Traitor Guard / Deserter",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 69,
+        "max": 86,
+        "Archetype_ID": "AFF022-03",
+        "Name": "Heretek / Dark Tinkerer",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 87,
+        "max": 100,
+        "Archetype_ID": "AFF022-04",
+        "Name": "Demagogue / Sorcerer",
+        "Power_Tier": "Standard"
+      }
+    ],
+    "AFF023": [
+      {
+        "min": 1,
+        "max": 50,
+        "Archetype_ID": "AFF023-01",
+        "Name": "Custodian Guard",
+        "Power_Tier": "Outlier"
+      },
+      {
+        "min": 51,
+        "max": 80,
+        "Archetype_ID": "AFF023-02",
+        "Name": "Allarus / Warden",
+        "Power_Tier": "Outlier"
+      },
+      {
+        "min": 81,
+        "max": 100,
+        "Archetype_ID": "AFF023-03",
+        "Name": "Shield-Captain",
+        "Power_Tier": "Outlier"
+      }
+    ]
+  },
+  "nature_and_rank": {
+    "nature": [
+      {
+        "min": 1,
+        "max": 55,
+        "ID": "NAT-01",
+        "Name": "Baseline Human",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 56,
+        "max": 68,
+        "ID": "NAT-02",
+        "Name": "Void-Born",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 69,
+        "max": 80,
+        "ID": "NAT-03",
+        "Name": "Cybernetically Augmented",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 81,
+        "max": 88,
+        "ID": "NAT-04",
+        "Name": "Abhuman (Ogryn / Ratling / etc.)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 89,
+        "max": 93,
+        "ID": "NAT-05",
+        "Name": "Mutant (Minor / Hidden)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 94,
+        "max": 96,
+        "ID": "NAT-06",
+        "Name": "Psyker (Sanctioned or Latent)",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 97,
+        "max": 98,
+        "ID": "NAT-07",
+        "Name": "Blank / Pariah",
+        "Power_Tier": "Outlier"
+      },
+      {
+        "min": 99,
+        "max": 100,
+        "ID": "NAT-08",
+        "Name": "Transhuman / Gene-Forged",
+        "Power_Tier": "Outlier"
+      }
+    ],
+    "rank": [
+      {
+        "min": 1,
+        "max": 25,
+        "ID": "RNK-01",
+        "Name": "Initiate / Greenhorn / Recruit",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 26,
+        "max": 55,
+        "ID": "RNK-02",
+        "Name": "Line / Rank-and-File",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 56,
+        "max": 75,
+        "ID": "RNK-03",
+        "Name": "Veteran / Experienced",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 76,
+        "max": 88,
+        "ID": "RNK-04",
+        "Name": "Junior Officer / NCO / Specialist Lead",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 89,
+        "max": 96,
+        "ID": "RNK-05",
+        "Name": "Senior Officer / Master / Envoy",
+        "Power_Tier": "Standard"
+      },
+      {
+        "min": 97,
+        "max": 100,
+        "ID": "RNK-06",
+        "Name": "Exceptional / Commander / Living Legend",
+        "Power_Tier": "Outlier"
+      }
+    ]
+  }
+}

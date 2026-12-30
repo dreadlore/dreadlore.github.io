@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DreadLore v1.2 — Character Skin Generator</title>
+<style>
+  :root {
+    --bg: #0f1113;
+    --panel: #171a1e;
+    --border: #2c313a;
+    --text: #d8dde6;
+    --muted: #8a94a6;
+    --accent: #c59b27;
+    --danger: #b5453c;
+    --ok: #4d8c6a;
+  }
+  * { box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  body { margin: 0; padding: 24px; background: var(--bg); color: var(--text); line-height: 1.5; }
+  .wrap { max-width: 920px; margin: 0 auto; }
+  h1 { margin: 0 0 4px; font-size: 1.4rem; color: var(--accent); letter-spacing: 0.04em; text-transform: uppercase; }
+  .sub { color: var(--muted); font-size: 0.85rem; margin-bottom: 20px; }
+  .card { background: var(--panel); border: 1px solid var(--border); padding: 16px; margin-bottom: 16px; border-radius: 4px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  label { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; cursor: pointer; }
+  select, button, input[type="file"] {
+    background: #101216; color: var(--text); border: 1px solid var(--border);
+    padding: 8px 12px; border-radius: 4px; font-size: 0.9rem;
+  }
+  button { cursor: pointer; text-transform: uppercase; letter-spacing: 0.03em; }
+  button.primary { background: var(--accent); color: #111; border-color: var(--accent); font-weight: bold; }
+  button:hover { opacity: 0.9; }
+  button:disabled { opacity: 0.4; cursor: not-allowed; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; }
+  .result-grid { display: grid; grid-template-columns: 140px 1fr auto; gap: 8px 12px; align-items: center; }
+  .tag { font-size: 0.72rem; padding: 2px 6px; border-radius: 3px; border: 1px solid var(--border); color: var(--muted); margin-left: 6px; }
+  .tag.big { border-color: var(--accent); color: var(--accent); }
+  .tag.out { border-color: var(--danger); color: #e06c65; }
+  .tag.lock { border-color: var(--ok); color: #7cc49b; }
+  pre { background: #0b0d0f; border: 1px solid var(--border); padding: 12px; overflow-x: auto; font-size: 0.82rem; max-height: 240px; }
+  .muted { color: var(--muted); font-size: 0.8rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>DreadLore // Character Skin Generator</h1>
+  <div class="sub">Schema v1.0-locked &bull; Ref: 40k-dl-arbiter-cheat-sheet-v1.2.pdf &bull; Modular build</div>
+
+  <div class="card">
+    <div class="muted" style="margin-bottom:8px;">STEP 1 — SET ARBITER GATES</div>
+    <div class="grid">
+      <label><input type="checkbox" id="gateB"> <span><strong>Big_Kids (B=1)</strong><br><span class="muted">AFF001, AFF006, AFF010</span></span></label>
+      <label><input type="checkbox" id="gateO"> <span><strong>Outliers (O=1)</strong><br><span class="muted">AFF016-04, NAT-07, NAT-08, RNK-06</span></span></label>
+      <label><input type="checkbox" id="custodes100" disabled> <span><strong>AFF023 Trigger (Roll 100)</strong><br><span class="muted">Requires Outliers (O=1)</span></span></label>
+    </div>
+    <div class="row" style="margin-top:16px;">
+      <div style="flex:1; min-width:260px;">
+        <div class="muted" style="margin-bottom:4px;">STEP 2 — CAMPAIGN TABLE</div>
+        <select id="tableSelect" style="width:100%;"></select>
+      </div>
+      <div style="align-self:flex-end;">
+        <button class="primary" id="btnRollAll" disabled>Roll Full Character</button>
+        <button id="btnForceCustodes" disabled>Assign AFF023</button>
+      </div>
+    </div>
+    <div class="row">
+      <span class="muted">Optional custom JSON:</span>
+      <input type="file" id="jsonLoader" accept=".json">
+      <span class="muted" id="dataStatus">Loading ./40k_dl_data.json...</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="muted" style="margin-bottom:10px;">CURRENT CHARACTER SKIN</div>
+    <div class="result-grid">
+      <strong>Affiliation</strong>
+      <div id="outAff">—</div>
+      <button id="rerollAff" disabled>Reroll</button>
+
+      <strong>Archetype</strong>
+      <div id="outArch">—</div>
+      <button id="rerollArch" disabled>Reroll</button>
+
+      <strong>Nature</strong>
+      <div id="outNat">—</div>
+      <button id="rerollNat" disabled>Reroll</button>
+
+      <strong>Rank</strong>
+      <div id="outRnk">—</div>
+      <button id="rerollRnk" disabled>Reroll</button>
+    </div>
+    <div class="row" style="margin-top:14px;">
+      <button id="btnCopy">Copy Current</button>
+      <button id="btnClearLog">Clear Log</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="muted" style="margin-bottom:6px;">SESSION LOG</div>
+    <pre id="sessionLog">No rolls yet.</pre>
+  </div>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>
